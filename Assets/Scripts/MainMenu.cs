@@ -1,0 +1,27 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class MainMenu : MonoBehaviour
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    public void play ()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1); //le decimos que cargue la escena siguiente a la actual, en este caso el nivel 1
+    }
+
+    public void quit ()
+    {
+        
+    }
+}
